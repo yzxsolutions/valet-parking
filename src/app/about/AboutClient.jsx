@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Users, Flag, Target, Heart, ArrowDown } from "lucide-react";
+import TeamSection from "@/components/sections/TeamSection";
 
 
 
@@ -168,6 +169,9 @@ export default function AboutClient() {
           </div>
         </div>
       </section>
+
+      {/* Team Section */}
+      <TeamSection />
     
 
     </div>
