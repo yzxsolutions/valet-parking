@@ -8,8 +8,18 @@ import { Clock, MapPin, Phone, Send, Loader, CheckCircle } from "lucide-react";
 // --- Data for the contact info cards ---
 const contactDetails = [
   { icon: Clock, title: "Dubai Office Hours", lines: ["Monday-Friday", "9:00 am to 6:00 pm"] },
-  { icon: MapPin, title: "Our Address", lines: ["Al Mamzar Building , Dubai"] },
-  { icon: Phone, title: "Get In Touch", lines: ["+971 561464784", "+971 543308944"] },
+  {
+    icon: MapPin,
+    title: "Our Address",
+    lines: [
+      "Qasar Al Haya Valet Parking Service L.L.C",
+      "TAHA Business Center",
+      "RNA Resources Building",
+      "Landmark Comp, Al Quoz 3, Dubai",
+      "Office 3B - 304",
+    ],
+  },
+  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285"] },
 ];
 
 // --- Reusable Components ---

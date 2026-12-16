@@ -14,7 +14,7 @@ export default function CallModal({ isOpen, onClose }) {
     if (info.offset.x > 180) { // ✅ swipe far enough
       setIsCalling(true);
       // ✅ trigger phone call
-      window.location.href = "tel:+971543308944"; // replace with your number
+      window.location.href = "tel:+97145763285";
       setTimeout(() => {
         onClose();
         setIsCalling(false);

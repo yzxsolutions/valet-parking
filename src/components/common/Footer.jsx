@@ -6,8 +6,17 @@ import Image from "next/image";
 
 const contactDetails = [
   { icon: Clock, title: "Dubai Office Hours", lines: ["Monday-Friday", "9:00 am to 6:00 pm"] },
-  { icon: Phone, title: "Get In Touch", lines: ["+971 561464784", "+971 543308944"] },
-  { icon: MapPin, title: "Our Address", lines: ["Al Mamzar Building, Dubai"] },
+  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285"] },
+  {
+    icon: MapPin,
+    title: "Our Address",
+    lines: [
+      "TAHA Business Center",
+      "RNA Resources Building",
+      "Landmark Comp, Al Quoz 3, Dubai",
+      "Office 3B - 304",
+    ],
+  },
 ];
 
 const Footer = () => {
@@ -16,10 +25,13 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         
         {/* Logo */}
-        <div className="mb-8 flex justify-center items-center">
+        <div className="mb-8 flex flex-col justify-center items-center">
           <Link href="/" className="text-3xl font-bold text-gray-900">
-            <Image src="/icons/logo.svg" width={180} height={180} alt="Logo" />
+            <Image src="/icons/logo.svg" width={180} height={180} alt="Qasar Al Haya Valet Parking Service L.L.C" />
           </Link>
+          <p className="mt-3 text-sm font-semibold tracking-wide text-gray-800">
+            Qasar Al Haya Valet Parking Service L.L.C
+          </p>
         </div>
 
        
@@ -72,10 +84,13 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="text-gray-500 text-sm">
-          © {new Date().getFullYear()} Created by{" "}
-          <Link href="https://codeteak.com" className="hover:text-gray-700 font-medium">
-            Codeteak Technologies PVT. LTD
-          </Link>
+          <p className="mb-1">© {new Date().getFullYear()} Qasar Al Haya Valet Parking Service L.L.C</p>
+          <p>
+            Created by{" "}
+            <Link href="https://codeteak.com" className="hover:text-gray-700 font-medium">
+              Codeteak Technologies PVT. LTD
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

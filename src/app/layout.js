@@ -37,7 +37,7 @@ export const metadata = {
     title: 'Qasar Al Haya | Premium Valet Parking Services',
     description: 'Elevate your guest experience with our professional valet parking solutions.',
     url: 'https://www.qhvalet.com', // IMPORTANT: Change this to your domain
-    siteName: 'Qasar Al Haya Valet Parking',
+    siteName: 'Qasar Al Haya Valet Parking Service L.L.C',
     images: [
       {
         url: '/og-image.png', // The image in your /public folder
@@ -60,8 +60,8 @@ export const metadata = {
 
   // --- Other useful metadata ---
   keywords: ['valet parking', 'private event valet', 'corporate valet', 'hotel valet', 'restaurant valet', 'premium parking service'],
-  authors: [{ name: 'Qasar Al Haya' }],
-  creator: 'Qasar Al Haya',
+  authors: [{ name: 'Qasar Al Haya Valet Parking Service L.L.C' }],
+  creator: 'Qasar Al Haya Valet Parking Service L.L.C',
 };
 
 // --- CLEANED UP ROOT LAYOUT ---
