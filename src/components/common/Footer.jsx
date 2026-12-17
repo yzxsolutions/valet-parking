@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Twitter, Instagram, Facebook, Clock, MapPin, Phone } from "lucide-react";
+import { Github, Twitter, Instagram, Facebook, Clock, MapPin, Phone, Mail } from "lucide-react";
 import Image from "next/image";
 
 const contactDetails = [
   { icon: Clock, title: "Dubai Office Hours", lines: ["Monday-Friday", "9:00 am to 6:00 pm"] },
   { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285", "+971 561464784"] },
+  { icon: Mail, title: "Email", lines: ["qasaralhaya@gmail.com"] },
   {
     icon: MapPin,
     title: "Our Address",
@@ -53,14 +54,18 @@ const Footer = () => {
 
        
          {/* Contact Section */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {contactDetails.map((detail, idx) => (
             <div key={idx} className="text-start flex items-start gap-4 justify-center ">
               <detail.icon className="w-6 h-6  text-gray-600 mb-3" />
               <div>
                 <h4 className="font-semibold text-gray-800 mb-2">{detail.title}</h4>
               {detail.lines.map((line, i) => (
-                <p key={i} className="text-gray-600 text-sm">{line}</p>
+                <p key={i} className="text-gray-600 text-sm">
+                  {line.includes("@") ? (
+                    <a href={`mailto:${line}`} className="hover:text-gray-900">{line}</a>
+                  ) : line}
+                </p>
               ))}
               </div>
             </div>

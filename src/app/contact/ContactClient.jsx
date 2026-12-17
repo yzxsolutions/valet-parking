@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Clock, MapPin, Phone, Send, Loader, CheckCircle } from "lucide-react";
+import { Clock, MapPin, Phone, Mail, Send, Loader, CheckCircle } from "lucide-react";
 
 // --- Data for the contact info cards ---
 const contactDetails = [
@@ -20,6 +20,7 @@ const contactDetails = [
     ],
   },
   { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285", "+971 561464784"] },
+  { icon: Mail, title: "Email", lines: ["qasaralhaya@gmail.com"] },
 ];
 
 // --- Reusable Components ---
@@ -30,7 +31,13 @@ const ContactInfoCard = ({ icon: Icon, title, lines }) => (
       <h3 className="text-sm font-bold text-amber-600 uppercase tracking-wider">{title}</h3>
     </div>
     <div className="text-slate-800 font-medium">
-      {lines.map((line, i) => <p key={i}>{line}</p>)}
+      {lines.map((line, i) => (
+        <p key={i}>
+          {line.includes("@") ? (
+            <a href={`mailto:${line}`} className="hover:text-amber-600">{line}</a>
+          ) : line}
+        </p>
+      ))}
     </div>
   </div>
 );
