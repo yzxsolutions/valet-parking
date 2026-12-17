@@ -19,7 +19,7 @@ const contactDetails = [
       "Office 3B - 304",
     ],
   },
-  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285"] },
+  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285", "+971 561464784"] },
 ];
 
 // --- Reusable Components ---

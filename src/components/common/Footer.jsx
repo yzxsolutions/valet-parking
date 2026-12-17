@@ -6,7 +6,7 @@ import Image from "next/image";
 
 const contactDetails = [
   { icon: Clock, title: "Dubai Office Hours", lines: ["Monday-Friday", "9:00 am to 6:00 pm"] },
-  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285"] },
+  { icon: Phone, title: "Get In Touch", lines: ["+971 4 576 3285", "+971 561464784"] },
   {
     icon: MapPin,
     title: "Our Address",
